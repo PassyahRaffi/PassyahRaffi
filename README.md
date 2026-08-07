@@ -9,5 +9,5 @@
 ```bash
 > Dev mode: ACTIVE
 > Location: Bandung, Indonesia
-> Deploying ideas to: https://passyah-raffi.vercel.app/
+> Deploying ideas to: passyah-raffi.com
 > Uptime: 24/7
