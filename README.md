@@ -127,14 +127,16 @@ Designing end-to-end workflows, integration layers, data flows, and maintainable
 
 ---
 
-## 📊 GitHub Stats
+## 📈 GitHub Activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=PassyahRaffi&show_icons=true&theme=github_dark&hide_border=true" />
+  Consistently building and maintaining production-focused projects across fullstack development, commerce systems, Shopify, integrations, and automation.
 </p>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PassyahRaffi&layout=compact&theme=github_dark&hide_border=true" />
+  <a href="https://github.com/PassyahRaffi?tab=repositories">
+    <img src="https://img.shields.io/badge/View_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 </p>
 
 ---
