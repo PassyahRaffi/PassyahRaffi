@@ -4,14 +4,10 @@
   </a>
 </p>
 
-<h1 align="center">Muhammad Passyah Abdul Raffi</h1>
-<p align="center"><strong>Product &amp; Technical Delivery | Commerce, ERP &amp; Automation</strong></p>
-<p align="center">Product-focused Fullstack Engineer · Bandung, Indonesia</p>
-
 <p align="center">
-  <a href="https://docs.google.com/document/d/1ZX0sDRbzLphpy7CcsJ5qrqU2CBKDL90vBdMdT-VAT2o/edit?usp=sharing"><img src="https://img.shields.io/badge/View_CV-22D3EE?style=for-the-badge&amp;logo=googledocs&amp;logoColor=0B1220" alt="View CV" /></a>
-  <a href="https://passyah-raffi.com"><img src="https://img.shields.io/badge/Portfolio-13243A?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Visit personal portfolio" /></a>
-  <a href="https://www.linkedin.com/in/passyah-raffi"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn" /></a>
+  <a href="https://docs.google.com/document/d/1ZX0sDRbzLphpy7CcsJ5qrqU2CBKDL90vBdMdT-VAT2o/edit?usp=sharing"><img src="https://img.shields.io/badge/View_CV-1C3045?style=for-the-badge&amp;logo=googledocs&amp;logoColor=8BE1DC" alt="View CV" /></a>
+  <a href="https://passyah-raffi.com"><img src="https://img.shields.io/badge/Portfolio-1C3045?style=for-the-badge&amp;logo=vercel&amp;logoColor=8BE1DC" alt="Visit personal portfolio" /></a>
+  <a href="https://www.linkedin.com/in/passyah-raffi"><img src="https://img.shields.io/badge/LinkedIn-1C3045?style=for-the-badge&amp;logo=linkedin&amp;logoColor=8BE1DC" alt="Connect on LinkedIn" /></a>
 </p>
 
 ---
