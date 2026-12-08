@@ -1,13 +1,18 @@
-<p align="center">
+<p>
   <a href="https://passyah-raffi.com">
-    <img src="assets/hero.png" alt="Muhammad Passyah Abdul Raffi — Product & Technical Delivery. Commerce, ERP & Automation." width="100%" />
+    <picture>
+      <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/profile-hero-mobile-static.svg" />
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-hero-static.svg" />
+      <source media="(max-width: 600px)" srcset="assets/profile-hero-mobile.svg" />
+      <img src="assets/profile-hero.svg" alt="Muhammad Passyah Abdul Raffi. Business context. Engineered delivery. Product & Technical Delivery — Commerce, ERP & Automation." width="100%" />
+    </picture>
   </a>
 </p>
 
-<p align="center">
-  <a href="https://docs.google.com/document/d/1ZX0sDRbzLphpy7CcsJ5qrqU2CBKDL90vBdMdT-VAT2o/edit?usp=sharing"><img src="https://img.shields.io/badge/View_CV-1C3045?style=for-the-badge&amp;logo=googledocs&amp;logoColor=8BE1DC" alt="View CV" /></a>
-  <a href="https://passyah-raffi.com"><img src="https://img.shields.io/badge/Portfolio-1C3045?style=for-the-badge&amp;logo=vercel&amp;logoColor=8BE1DC" alt="Visit personal portfolio" /></a>
-  <a href="https://www.linkedin.com/in/passyah-raffi"><img src="https://img.shields.io/badge/LinkedIn-1C3045?style=for-the-badge&amp;logo=linkedin&amp;logoColor=8BE1DC" alt="Connect on LinkedIn" /></a>
+<p>
+  <a href="https://passyah-raffi.com">Portfolio ↗</a> &nbsp; / &nbsp;
+  <a href="https://docs.google.com/document/d/1ZX0sDRbzLphpy7CcsJ5qrqU2CBKDL90vBdMdT-VAT2o/edit?usp=sharing">View CV ↗</a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/passyah-raffi">LinkedIn ↗</a>
 </p>
 
 ---
@@ -33,8 +38,13 @@ I combine hands-on development with data-informed decisions across **commerce, E
 
 ## How I work
 
-<p align="center">
-  <img src="assets/delivery.png" alt="Delivery workflow: Discover → Define → Build → Validate → Deliver" width="100%" />
+<p>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/delivery-flow-mobile-static.svg" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/delivery-flow-static.svg" />
+    <source media="(max-width: 600px)" srcset="assets/delivery-flow-mobile.svg" />
+    <img src="assets/delivery-flow.svg" alt="Delivery workflow: Discover → Define → Build → Validate → Deliver" width="100%" />
+  </picture>
 </p>
 
 **Discover** the operational problem → **Define** requirements and priorities → **Build** the solution → **Validate** through integration checks and UAT → **Deliver** with release support and handover.

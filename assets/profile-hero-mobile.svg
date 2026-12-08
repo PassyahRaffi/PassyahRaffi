@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="620" viewBox="0 0 640 620" role="img" aria-labelledby="title desc">
+  <title id="title">Muhammad Passyah Abdul Raffi — Product &amp; Technical Delivery</title>
+  <desc id="desc">Business context. Engineered delivery. Commerce, ERP and Automation.</desc>
+  <style>.still{display:none}@media(prefers-reduced-motion:reduce){.motion,.kinetic{display:none}.still{display:inline}}</style>
+  <rect width="640" height="620" fill="#101114"/>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <g fill="#F1EDE5" font-size="29"><text x="40" y="56">Muhammad Passyah</text><text x="40" y="94">Abdul Raffi</text></g>
+    <path d="M40 123H600" stroke="#555250"/>
+    <g fill="#F1EDE5" font-family="Georgia,Times New Roman,serif" font-size="55" letter-spacing="-1.6"><text x="38" y="210">Business context.</text><g class="still"><text x="38" y="279">Engineered delivery.</text></g><g class="kinetic" opacity="1"><text x="38" y="279">Engineered delivery.</text><animate attributeName="opacity" values="1;1;0;0;0;0;1" keyTimes="0;.27;.33;.60;.66;.94;1" dur="15s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 -8;0 -8;0 8;0 8;0 0" keyTimes="0;.27;.33;.60;.66;.94;1" dur="15s" repeatCount="indefinite"/></g><g class="kinetic" opacity="0"><text x="38" y="279">Connected systems.</text><animate attributeName="opacity" values="0;0;1;1;0;0;0" keyTimes="0;.27;.33;.60;.66;.94;1" dur="15s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 8;0 8;0 0;0 0;0 -8;0 -8;0 8" keyTimes="0;.27;.33;.60;.66;.94;1" dur="15s" repeatCount="indefinite"/></g><g class="kinetic" opacity="0"><text x="38" y="279">Practical automation.</text><animate attributeName="opacity" values="0;0;0;0;1;1;0" keyTimes="0;.27;.33;.60;.66;.94;1" dur="15s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 8;0 8;0 8;0 8;0 0;0 0;0 -8" keyTimes="0;.27;.33;.60;.66;.94;1" dur="15s" repeatCount="indefinite"/></g></g>
+    <g fill="#BAB6AD" font-size="29"><text x="40" y="350">Product &amp;</text><text x="40" y="389">Technical Delivery</text></g>
+    <path d="M40 433H600" stroke="#555250"/>
+    <path d="M40 433H132" stroke="#C8AC83" stroke-width="2"/>
+    <g class="motion"><path d="M40 433H132" stroke="#C8AC83" stroke-width="2"><animateTransform attributeName="transform" type="translate" values="0 0;468 0;0 0" dur="12s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/></path></g>
+    <g fill="#F1EDE5" font-size="29"><text x="40" y="484">Commerce</text><text x="40" y="531">ERP</text><text x="40" y="578">Automation</text></g>
+    <g class="motion" fill="#C8AC83" font-size="29">
+      <text x="40" y="484" opacity="0">Commerce<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.08;.26;.34;1" dur="12s" repeatCount="indefinite"/></text>
+      <text x="40" y="531" opacity="0">ERP<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.26;.34;.58;.66;1" dur="12s" repeatCount="indefinite"/></text>
+      <text x="40" y="578" opacity="0">Automation<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.58;.66;.9;1" dur="12s" repeatCount="indefinite"/></text>
+    </g>
+  </g>
+</svg>
