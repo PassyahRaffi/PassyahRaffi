@@ -10,8 +10,8 @@
     <g fill="#BAB6AD" font-size="29"><text x="40" y="350">Product &amp;</text><text x="40" y="389">Technical Delivery</text></g>
     <path d="M40 433H600" stroke="#555250"/>
     <path d="M40 433H132" stroke="#C8AC83" stroke-width="2"/>
-    
+
     <g fill="#F1EDE5" font-size="29"><text x="40" y="484">Commerce</text><text x="40" y="531">ERP</text><text x="40" y="578">Automation</text></g>
-    
+
   </g>
 </svg>
