@@ -34,6 +34,62 @@ I translate business and operational problems into clear requirements, practical
 - 🔗 REST API, GraphQL & System Integration
 - 📊 Operational Dashboards & Internal Systems
 - 🚀 Performance Optimization & Production Deployment
+- 🔐 Linux Server Security, Maintenance & Production Troubleshooting
+- 📋 Sprint Deliverables, Prioritization & Cross-functional Coordination
+- 🧪 API Integration Checks, UAT, Release Support & Handover
+
+---
+
+## 📋 Delivery, UAT & Technical Operations
+
+### Product Delivery & Sprint Planning
+
+<p>
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&amp;logo=jira&amp;logoColor=white" alt="Jira" />
+  <img src="https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&amp;logo=trello&amp;logoColor=white" alt="Trello" />
+  <img src="https://img.shields.io/badge/Figma-24292F?style=for-the-badge&amp;logo=figma&amp;logoColor=white" alt="Figma" />
+</p>
+
+**Requirements, workflow mapping, sprint deliverables, prioritization, and stakeholder coordination.** I turn business needs into scoped work, document decisions and trade-offs, and prepare phased delivery plans with Engineering, Design, Commerce, Finance, Warehouse, and HR.
+
+### API Validation, UAT & Handover
+
+<p>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&amp;logo=postman&amp;logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/UAT-2D4A63?style=for-the-badge" alt="User acceptance testing practice" />
+</p>
+
+**Integration checks, sandbox test scenarios, cross-functional UAT, issue resolution, release support, and handover.** My work includes coordinating courier and marketplace API requirements, access, rollout dependencies, and customer privacy requirements.
+
+### Server Security, DevOps & Reliability
+
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,docker,nginx,git,github,vercel" alt="Linux, Docker, Nginx, Git, GitHub, Vercel" />
+  <img src="https://img.shields.io/badge/PM2-2B037A?style=for-the-badge&amp;logo=pm2&amp;logoColor=white" alt="PM2 process management" />
+</p>
+
+**Linux server security and maintenance, CI/CD deployments, code review, and production troubleshooting.** Application work also includes authentication, role-based access controls, and operational issue resolution across commerce and internal systems.
+
+### Data, ERP & Business Decisions
+
+<p>
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge" alt="Microsoft SQL Server" />
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&amp;logo=prisma&amp;logoColor=white" alt="Prisma" />
+  <img src="https://img.shields.io/badge/ERPNext-0089FF?style=for-the-badge" alt="ERPNext" />
+  <img src="https://img.shields.io/badge/PowerBiz_%2F_POS-374151?style=for-the-badge" alt="PowerBiz and POS" />
+</p>
+
+**SQL analysis, KPI definitions, reporting requirements, ETL, and reconciliation.** I connect commerce questions with data requirements and ERP workflows, while keeping marketplace sales, advertising attribution, and inventory definitions distinct.
+
+---
+
+## 🎯 Delivery & Technical Ownership
+
+- **Scope and delivery risk:** prioritized shipment tracking before booking automation, then coordinated courier sandbox UAT and rollout dependencies at LOGO DE CORPS.
+- **Decisions and trade-offs:** documented multi-brand loyalty rules, customer matching, and refund questions; escalated policy decisions and proposed a phased balance migration with customer-level reconciliation.
+- **Cross-functional execution:** coordinated requirements, UAT, support, and handover for ERP-connected operations and internal systems with Finance, Operations, HR, and Design at PT MAHA NAGARI NUSANTARA.
+- **Production responsibility:** manage Linux security and maintenance, review code, handle CI/CD deployments, and troubleshoot production issues at LOGO DE CORPS.
 
 ---
 
