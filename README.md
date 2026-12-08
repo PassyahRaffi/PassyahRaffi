@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://passyah-raffi.com">
-    <img src="assets/hero.gif" alt="Muhammad Passyah Abdul Raffi — Product & Technical Delivery. Commerce, ERP & Automation." width="100%" />
+    <img src="assets/hero.png" alt="Muhammad Passyah Abdul Raffi — Product & Technical Delivery. Commerce, ERP & Automation." width="100%" />
   </a>
 </p>
 
@@ -34,7 +34,7 @@ I combine hands-on development with data-informed decisions across **commerce, E
 ## How I work
 
 <p align="center">
-  <img src="assets/delivery.gif" alt="Delivery workflow: Discover → Define → Build → Validate → Deliver" width="100%" />
+  <img src="assets/delivery.png" alt="Delivery workflow: Discover → Define → Build → Validate → Deliver" width="100%" />
 </p>
 
 **Discover** the operational problem → **Define** requirements and priorities → **Build** the solution → **Validate** through integration checks and UAT → **Deliver** with release support and handover.
