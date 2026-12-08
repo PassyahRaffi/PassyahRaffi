@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-labelledby="title desc">
-  <title id="title">How I deliver</title><desc id="desc">Discover, define, build, validate and deliver.</desc>
-  <style>@media(prefers-reduced-motion:reduce){.motion{display:none}}</style>
-  <rect width="640" height="400" fill="#101114"/>
-  <path d="M43 43V353" stroke="#555250"/>
-  <g fill="#F1EDE5" font-family="Arial,Helvetica,sans-serif" font-size="31"><text x="84" y="60">Discover</text><text x="84" y="134">Define</text><text x="84" y="208">Build</text><text x="84" y="282">Validate</text><text x="84" y="356">Deliver</text></g>
-  <g class="motion"><path d="M43 43V93" stroke="#C8AC83" stroke-width="3"><animateTransform attributeName="transform" type="translate" values="0 0;0 260;0 0" dur="12s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/></path></g>
-</svg>

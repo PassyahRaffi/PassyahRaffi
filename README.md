@@ -1,101 +1,178 @@
+<h1 align="center">Muhammad Passyah Abdul Raffi</h1>
+
+<p align="center">
+  <strong>Product &amp; Technical Delivery | Commerce, ERP &amp; Automation</strong>
+</p>
+
+<p align="center">
+  Product-focused Fullstack Engineer · Bandung, Indonesia
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=22&amp;duration=3000&amp;pause=1500&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=500&amp;height=50&amp;lines=Commerce+%26+Shopify;ERP+%26+Business+Systems;API+Integration+%26+Automation;From+Requirements+to+Delivery" alt="Engineering focus: Commerce and Shopify, ERP and business systems, API integration and automation, requirements to delivery" width="500" />
+</p>
+
+<p align="center">
+  <a href="https://passyah-raffi.com">Portfolio</a> &nbsp; · &nbsp;
+  <a href="https://docs.google.com/document/d/1ZX0sDRbzLphpy7CcsJ5qrqU2CBKDL90vBdMdT-VAT2o/edit?usp=sharing">View CV</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/passyah-raffi">LinkedIn</a>
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+I'm a **product-focused Fullstack Engineer with 4+ years of experience** building **commerce, ERP, and internal business systems**.
+
+My work combines hands-on engineering with requirements, prioritization, cross-functional coordination, UAT, and release support. I work across Shopify, ERP, CRM and loyalty, marketplace analytics, API integrations, and workflow automation.
+
+I translate business and operational problems into clear requirements, practical delivery plans, and maintainable systems.
+
+- 🛒 Commerce Systems & E-commerce Engineering
+- 🤖 AI Automation & Workflow Automation
+- 🏗️ System Architecture & End-to-End Workflows
+- 🔗 REST API, GraphQL & System Integration
+- 📊 Operational Dashboards & Internal Systems
+- 🚀 Performance Optimization & Production Deployment
+
+---
+
+## 🛍️ Commerce & Shopify
+
+<p>
+  <img src="https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white" />
+  <img src="https://img.shields.io/badge/Liquid-95BF47?style=for-the-badge&logo=shopify&logoColor=white" />
+  <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge" />
+</p>
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,nuxt,ts,js,tailwind,html,css" alt="react, nextjs, vue, nuxt, ts, js, tailwind, html, css" />
+</p>
+
+### Backend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel" alt="nodejs, express, php, laravel" />
+</p>
+
+### Database & Backend Services
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,supabase,mysql,redis" alt="postgres, supabase, mysql, redis" />
+</p>
+
+### Infrastructure & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,nginx,git,github,gitlab,linux,vercel,vscode,postman" alt="docker, nginx, git, github, gitlab, linux, vercel, vscode, postman" />
+</p>
+
+---
+
+## 🎯 Product & Engineering Focus
+
+```text
+Business / Operational Problem
+              ↓
+   Requirements & Prioritization
+              ↓
+      System Architecture
+              ↓
+Frontend / Commerce Experience
+              ↓
+       API / Integration Layer
+              ↓
+        Backend Services
+              ↓
+      Database & Data Flow
+              ↓
+ AI / Workflow Automation
+              ↓
+ Dashboard / Internal System
+              ↓
+     UAT & Release Support
+              ↓
+   Production & Monitoring
+```
+
+My main engineering focus:
+
+- Requirements, prioritization, and delivery planning
+- Cross-functional UAT and handover
+- Commerce system architecture
+- AI-assisted workflow automation
+- Shopify custom development
+- API & third-party integrations
+- ERP and operational system integration
+- Customer and order workflows
+- Internal dashboards and business tools
+- Authentication and role-based access
+- Performance optimization
+- Production deployment and troubleshooting
+
+---
+
+## 🚀 Selected Engineering Areas
+
+### Commerce Systems
+Building and improving commerce infrastructure across storefronts, customer journeys, backend services, integrations, fulfillment, analytics, and internal operational workflows.
+
+### AI Automation
+Developing AI-assisted and workflow automation systems that reduce repetitive operational work and support structured business processes.
+
+### Fullstack Development
+Building production applications using modern frontend frameworks, backend APIs, databases, authentication, and scalable application architecture.
+
+### Product & Technical Delivery
+Mapping workflows, defining requirements, documenting decisions and trade-offs, coordinating UAT, and supporting phased releases across business and engineering teams.
+
+---
+
+## 📈 GitHub Activity
+
+<p align="center">
+  Consistently building and maintaining production-focused projects across fullstack development, commerce systems, Shopify, integrations, and automation.
+</p>
+
+<p align="center">
+  <a href="https://github.com/PassyahRaffi?tab=repositories">
+    <img src="https://img.shields.io/badge/View_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=PassyahRaffi&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+</p>
+
+---
+
+## 🌐 Connect With Me
+
 <p>
   <a href="https://passyah-raffi.com">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/profile-hero-mobile-static.svg" />
-      <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-hero-static.svg" />
-      <source media="(max-width: 600px)" srcset="assets/profile-hero-mobile.svg" />
-      <img src="assets/profile-hero.svg" alt="Muhammad Passyah Abdul Raffi. Business context. Engineered delivery. Product & Technical Delivery — Commerce, ERP & Automation." width="100%" />
-    </picture>
+    <img src="https://img.shields.io/badge/Portfolio-passyah--raffi.com-111111?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
 </p>
 
 <p>
-  <a href="https://passyah-raffi.com">Portfolio ↗</a> &nbsp; / &nbsp;
-  <a href="https://docs.google.com/document/d/1ZX0sDRbzLphpy7CcsJ5qrqU2CBKDL90vBdMdT-VAT2o/edit?usp=sharing">View CV ↗</a> &nbsp; / &nbsp;
-  <a href="https://www.linkedin.com/in/passyah-raffi">LinkedIn ↗</a>
+  <a href="https://www.linkedin.com/in/passyah-raffi">
+    <img src="https://img.shields.io/badge/LinkedIn-Passyah_Raffi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
 </p>
 
 ---
-
-## About me
-
-I'm a **product-focused fullstack engineer with 4+ years of experience** building commerce and internal business systems. I translate operational problems into structured requirements, delivery priorities, and practical technical solutions.
-
-My work connects engineering with Design, Commerce, Finance, Warehouse, and HR—from understanding workflows and making trade-offs to implementation, UAT, deployment, and handover.
-
-I combine hands-on development with data-informed decisions across **commerce, ERP, CRM and loyalty, marketplace analytics, API integrations, and automation**.
-
-## Core competencies
-
-| Area | What I bring |
-| --- | --- |
-| Product & delivery | Problem discovery, requirements, workflow mapping, prioritization, phased plans, decision logs, stakeholder coordination, UAT and handover |
-| Commerce & Shopify | Storefront development, customer journeys, Shopify Liquid, order and fulfillment workflows |
-| ERP & internal systems | Sales orders, inventory, warehouse flows, helpdesk, authentication and role-based access |
-| CRM & loyalty | Membership journeys, customer identity, points and voucher rules, return/refund scenarios, migration planning |
-| Data & analytics | SQL, KPI definitions, reporting requirements, marketplace ETL and reconciliation |
-| Integration & automation | REST APIs, courier and marketplace integrations, process automation and AI-assisted workflows |
-
-## How I work
-
-<p>
-  <picture>
-    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/delivery-flow-mobile-static.svg" />
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/delivery-flow-static.svg" />
-    <source media="(max-width: 600px)" srcset="assets/delivery-flow-mobile.svg" />
-    <img src="assets/delivery-flow.svg" alt="Delivery workflow: Discover → Define → Build → Validate → Deliver" width="100%" />
-  </picture>
-</p>
-
-**Discover** the operational problem → **Define** requirements and priorities → **Build** the solution → **Validate** through integration checks and UAT → **Deliver** with release support and handover.
-
-## Selected projects
-
-### ERP Operations & Cross-Division Helpdesk
-**PT MAHA NAGARI NUSANTARA · 2024–2026**
-
-Supported ERP-connected sales orders, inventory, warehouse flows, delivery notes, and sales invoices through requirements, integration checks, UAT, and issue resolution. Designed and built a cross-division Helpdesk with status tracking, access controls, and reporting.
-
-### Multi-Brand CRM & Loyalty
-**LOGO DE CORPS · 2026**
-
-Mapped membership journeys and requirements for customer identity, loyalty points, vouchers, and returns/refunds. Documented policy trade-offs and proposed a phased balance migration with customer-level reconciliation.
-
-### Marketplace Data Integration & Analytics
-**LOGO DE CORPS · 2026**
-
-Translated Commerce questions into KPI and reporting requirements. Developed marketplace extraction and ETL workflows with reconciliation checks, while separating sales, advertising attribution, and ERP inventory definitions.
-
-### Shipment Tracking & Logistics Integration
-**LOGO DE CORPS · 2026**
-
-Prioritized shipment tracking ahead of booking automation. Coordinated courier sandbox UAT and tracking development, documenting test scenarios, privacy requirements, and rollout dependencies.
-
-### AI-Assisted Recruitment
-**PT MAHA NAGARI NUSANTARA**
-
-Delivered recruitment workflows for screening, scoring, analytics, and candidate communication to reduce repetitive HR work.
-
-## Technology & tools
-
-| Layer | Technologies |
-| --- | --- |
-| Frontend & commerce | JavaScript, TypeScript, React, Next.js, Vue, Nuxt, Tailwind CSS, HTML/CSS, Shopify Liquid |
-| Backend & APIs | Node.js, Express, PHP, Laravel, REST APIs, authentication and RBAC |
-| Data & ERP | PostgreSQL, MySQL, SQL Server, Prisma, Redis, Supabase, ERPNext, PowerBiz/POS, ETL |
-| Infrastructure | Linux, Docker, Nginx, PM2, Vercel, CI/CD, server maintenance |
-| Delivery & collaboration | Git/GitHub, Postman, Figma, Jira, Trello, AI-assisted workflows |
-
-## Experience
-
-- **LOGO DE CORPS** — Web Developer Specialist / Fullstack Developer · Jul 2026–Present
-- **PT MAHA NAGARI NUSANTARA** — Web Developer / Fullstack Developer · Dec 2024–Jul 2026
-- **STUDIO ALVA** — Frontend Developer / Shopify Developer · Jul 2022–Nov 2024 (full-time); Nov 2024–Apr 2025 (freelance)
 
 <p align="center">
-  <a href="https://github.com/PassyahRaffi?tab=repositories">Explore my repositories</a> · <a href="https://passyah-raffi.com">Visit my portfolio</a>
+  <i>Building scalable digital systems that connect technology with real business operations.</i>
 </p>
-
----
-
-<p align="center"><i>Turning business needs into clear requirements, reliable systems, and practical delivery.</i></p>
